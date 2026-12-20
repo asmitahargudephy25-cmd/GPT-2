@@ -1,0 +1,3 @@
+torch>=2.2
+numpy
+# optional: sentence-transformers (real embeddings / cross-encoder in rag.py)
